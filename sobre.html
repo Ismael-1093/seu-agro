@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós — Seu Agro</title>
+  <meta name="description" content="Conheça a missão, visão e valores da Seu Agro, sua loja de produtos agropecuários.">
+  <link rel="icon" href="assets/logo-original.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">
+          <img src="assets/logo-original.svg" alt="Seu Agro — Do Campo ao Clique">
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="loja.html">Loja</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-btn" onclick="toggleCart(true)" aria-label="Abrir carrinho">
+            🛒
+            <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+          </button>
+          <button class="icon-btn menu-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-accent">
+      <div class="container">
+        <div class="section-header">
+          <h2>Sobre a Seu Agro</h2>
+          <p>Do campo ao clique: levamos o melhor do agronegócio até você.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Missão</h3>
+            <p class="muted">Fornecer produtos agropecuários de qualidade com preços justos, apoiando o produtor rural brasileiro com tecnologia e atendimento humanizado.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👁️</div>
+            <h3>Visão</h3>
+            <p class="muted">Ser a maior e mais confiável loja online do agronegócio brasileiro, presente em todas as propriedades rurais do país.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">💚</div>
+            <h3>Valores</h3>
+            <ul class="values-list">
+              <li><span>✔️</span> Compromisso com a qualidade</li>
+              <li><span>✔️</span> Respeito ao produtor rural</li>
+              <li><span>✔️</span> Sustentabilidade no campo</li>
+              <li><span>✔️</span> Transparência e confiança</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Faça Parte da Nossa História</h2>
+        <p>Conheça nossos produtos e descubra como podemos ajudar sua propriedade a produzir mais.</p>
+        <a href="loja.html" class="btn btn-secondary btn-lg">Ver Produtos →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-original.svg" alt="Seu Agro">
+          <p>Produtos agropecuários de qualidade para sua fazenda e plantação.</p>
+        </div>
+        <div>
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="loja.html">Loja</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li>📞 (11) 1234-5678</li>
+            <li>✉️ contato@seuagro.com</li>
+            <li>📍 São Paulo, SP</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Redes Sociais</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Seu Agro. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="cart-overlay" onclick="toggleCart(false)"></div>
+  <aside class="drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Carrinho</h3>
+      <button class="icon-btn" onclick="toggleCart(false)" aria-label="Fechar">✕</button>
+    </div>
+    <div class="drawer-items" id="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="drawer-total"><span>Total</span><span id="cart-total">R$ 0,00</span></div>
+      <button class="btn btn-primary btn-block" onclick="showToast('Compra finalizada! Obrigado 🌾')">Finalizar Compra</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
